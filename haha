@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CuriousHub</title>
+
+<style>
+
+body{
+    font-family: Arial;
+    margin:0;
+    background:#0f172a;
+    color:white;
+}
+
+/* Header */
+
+header{
+    background:#1e293b;
+    padding:20px;
+    text-align:center;
+    font-size:28px;
+    font-weight:bold;
+}
+
+/* Navigation */
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    background:#020617;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* Hero */
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:48px;
+}
+
+/* Cards */
+
+.container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:40px;
+}
+
+.card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#020617;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+CuriousHub
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Celebrities</a>
+<a href="#">Politics</a>
+<a href="#">Games</a>
+<a href="#">Trending</a>
+</nav>
+
+<section class="hero">
+<h1>Explore What People Are Curious About</h1>
+<p>Discover information about celebrities, politics, games and trending topics.</p>
+</section>
+
+<section class="container">
+
+<div class="card">
+<h3>Celebrities</h3>
+<p>Latest information about famous celebrities.</p>
+</div>
+
+<div class="card">
+<h3>Politics</h3>
+<p>Understand global politics and leaders.</p>
+</div>
+
+<div class="card">
+<h3>Gaming</h3>
+<p>Learn about popular games and updates.</p>
+</div>
+
+<div class="card">
+<h3>Trending Topics</h3>
+<p>Discover what the internet is talking about.</p>
+</div>
+
+</section>
+
+<footer>
+© 2026 CuriousHub
+</footer>
+
+</body>
+</html>
