@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guide to Bear Types</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <h1>Bear Types of the World</h1>
+      <p>
+        Bears are intelligent, adaptable mammals found across forests, mountains,
+        tundra, and tropical regions. This article introduces the eight living
+        bear species and what makes each one unique.
+      </p>
+    </header>
+
+    <main>
+      <article>
+        <section class="bear-card">
+          <h2>1. Brown Bear (<em>Ursus arctos</em>)</h2>
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/7/79/2010-kodiak-bear-1.jpg"
+            alt="A large brown bear walking across a grassy field"
+          />
+          <p>
+            Brown bears are among the most widespread bear species, living across
+            North America, Europe, and Asia. They vary widely in size, with
+            coastal populations often much larger than inland bears.
+          </p>
+        </section>
+
+        <section class="bear-card">
+          <h2>2. Polar Bear (<em>Ursus maritimus</em>)</h2>
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/e/e8/Polar_Bear_-_Alaska_%28cropped%29.jpg"
+            alt="A polar bear standing on sea ice"
+          />
+          <p>
+            Polar bears are highly specialized marine mammals that depend on sea
+            ice for hunting seals. Their thick fur and fat layers help them
+            survive extreme Arctic cold.
+          </p>
+        </section>
+
+        <section class="bear-card">
+          <h2>3. American Black Bear (<em>Ursus americanus</em>)</h2>
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/0/08/01_Schwarzb%C3%A4r.jpg"
+            alt="An American black bear standing in a forest"
+          />
+          <p>
+            American black bears are the most common bears in North America.
+            Despite the name, their coats can be black, brown, cinnamon, or even
+            blond.
+          </p>
+        </section>
+
+        <section class="bear-card">
+          <h2>4. Asiatic Black Bear (<em>Ursus thibetanus</em>)</h2>
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/2/24/Asiatic_black_bear_%28Ursus_thibetanus%29.jpg"
+            alt="An Asiatic black bear with a pale chest marking"
+          />
+          <p>
+            Asiatic black bears are found in parts of Asia, often in forested
+            mountain habitats. They are known for the light crescent-shaped patch
+            on their chest.
+          </p>
+        </section>
+
+        <section class="bear-card">
+          <h2>5. Sloth Bear (<em>Melursus ursinus</em>)</h2>
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/b/b1/Sloth_Bear_WD.jpg"
+            alt="A shaggy sloth bear walking through dry grass"
+          />
+          <p>
+            Native to the Indian subcontinent, sloth bears have long shaggy fur
+            and specialized lips for sucking up ants and termites.
+          </p>
+        </section>
+
+        <section class="bear-card">
+          <h2>6. Sun Bear (<em>Helarctos malayanus</em>)</h2>
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Sun_Bear_%28Helarctos_malayanus%29_%2831902455304%29.jpg"
+            alt="A sun bear with a golden chest patch"
+          />
+          <p>
+            Sun bears are the smallest bear species and live in Southeast Asian
+            tropical forests. Their long tongues help them feed on insects and
+            honey.
+          </p>
+        </section>
+
+        <section class="bear-card">
+          <h2>7. Spectacled Bear (<em>Tremarctos ornatus</em>)</h2>
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/5/50/Tremarctos_ornatus_25zz.jpg"
+            alt="A spectacled bear showing cream markings around its eyes"
+          />
+          <p>
+            The only bear native to South America, the spectacled bear is named
+            for pale facial markings that can resemble eyeglasses.
+          </p>
+        </section>
+
+        <section class="bear-card">
+          <h2>8. Giant Panda (<em>Ailuropoda melanoleuca</em>)</h2>
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Grosser_Panda.JPG"
+            alt="A giant panda eating bamboo"
+          />
+          <p>
+            Giant pandas are famous for their black-and-white coats and bamboo-
+            heavy diet. They are native to mountain forests in China.
+          </p>
+        </section>
+      </article>
+    </main>
+
+    <footer>
+      <p>Created as a quick educational guide to the world's bear species.</p>
+    </footer>
+  </body>
+</html>
